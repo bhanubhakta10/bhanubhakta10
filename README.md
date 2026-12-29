@@ -3,8 +3,8 @@
 **Information, AI & Data Science student** at Daiichi Institute of Technology, Tokyo 🇯🇵
 Originally from Nepal 🇳🇵 · JLPT N1 · Building AI-powered web applications
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanubhakta-dev/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bhanubhakta_10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhanubhakta10/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bhanubhakta10)
 
 ---
 
@@ -31,7 +31,7 @@ Originally from Nepal 🇳🇵 · JLPT N1 · Building AI-powered web application
 
 | Project | Description | Tech |
 |---|---|---|
-| [warikan-app](https://github.com/bhanubhakta-dev/warikan-app) | Japanese bill-splitting app (割り勘) — split expenses with friends, track who owes whom, and settle up easily | TypeScript |
+| [warikan-app](https://github.com/bhanubhakta10/warikan-app) | Japanese bill-splitting app (割り勘) — split expenses with friends, track who owes whom, and settle up easily | TypeScript |
 
 ### 🎯 Currently
 
